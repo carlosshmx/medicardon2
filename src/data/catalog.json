@@ -1,0 +1,91 @@
+{
+  "categories": [
+    {
+      "id": "traumatologia",
+      "name": "Traumatología",
+      "slug": "traumatologia",
+      "description": "Soluciones y materiales para procedimientos traumatológicos.",
+      "image": "https://ik.imagekit.io/lydzqzzkm/prod-1.jpg",
+      "active": true,
+      "subcategories": [
+        {
+          "id": "placas",
+          "name": "Placas",
+          "slug": "placas",
+          "description": "Placas para traumatología.",
+          "active": true,
+          "products": [
+            {
+              "id": "placa-dcp-recta-estrecha-2-7mm",
+              "slug": "placa-dcp-recta-estrecha-2-7mm",
+              "name": "Placa DCP recta estrecha 2.7mm",
+              "description": "Placa DCP recta estrecha 2.7mm",
+              "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20DCP%20Recta%20Estrecha%202.7mm.png",
+              "imageAlt": "Placa DCP recta estrecha 2.7mm",
+              "published": true
+            },
+            {
+              "id": "placa-lcp-femur-distal",
+              "slug": "placa-lcp-femur-distal",
+              "name": "Placa LCP Femur distal",
+              "description": "Placa LCP Femur distal",
+              "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20LCP%20Femur%20distal.png",
+              "imageAlt": "Placa LCP Femur distal",
+              "published": true
+            },
+            {
+              "id": "placa-lcp-curva",
+              "slug": "placa-lcp-curva",
+              "name": "Placa LCP curva",
+              "description": "Placa LCP curva",
+              "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20LCP%20curva.png",
+              "imageAlt": "Placa LCP curva",
+              "published": true
+            },
+            {
+              "id": "placa-lcp-lateral-sosten-tibial-4-5mm-5-0mm",
+              "slug": "placa-lcp-lateral-sosten-tibial-4-5mm-5-0mm",
+              "name": "Placa LCP lateral de sosten Tibial 4.5mm 5.0mm",
+              "description": "Placa LCP lateral de sosten Tibial 4.5mm 5.0mm",
+              "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20LCP%20lateral%20de%20sosten%20Tibial%204.5mm%205.0mm.png",
+              "imageAlt": "Placa LCP lateral de sosten Tibial 4.5mm 5.0mm",
+              "published": true
+            }
+          ]
+        },
+        { "id": "tornillos", "name": "Tornillos", "slug": "tornillos", "description": "Tornillos para traumatología.", "active": true, "products": [] },
+        { "id": "protesis", "name": "Protesis", "slug": "protesis", "description": "Prótesis para traumatología.", "active": true, "products": [] }
+      ]
+    },
+    {
+      "id": "neurocirugia",
+      "name": "Neurocirugía",
+      "slug": "neurocirugia",
+      "description": "Material especializado para procedimientos neuroquirúrgicos.",
+      "image": "https://ik.imagekit.io/lydzqzzkm/88afee99-9a45-4444-a780-87ef97c27d4c.png",
+      "active": true,
+      "subcategories": [
+        { "id": "columna-fijacion", "name": "Columna y sistemas de fijación", "slug": "columna-sistemas-fijacion", "description": "Sistemas de fijación para cirugía de columna.", "active": true, "products": [] },
+        { "id": "fijacion-craneal", "name": "Sistemas de fijación craneal", "slug": "sistemas-fijacion-craneal", "description": "Soluciones de fijación craneal.", "active": true, "products": [] },
+        { "id": "neurocirugia-craneal", "name": "Neurocirugía craneal", "slug": "neurocirugia-craneal", "description": "Material para procedimientos craneales.", "active": true, "products": [] },
+        { "id": "derivacion-lcr", "name": "Sistemas de derivación de LCR", "slug": "derivacion-lcr", "description": "Sistemas de derivación de líquido cefalorraquídeo.", "active": true, "products": [] },
+        { "id": "instrumental-neuroquirurgico", "name": "Instrumental neuroquirúrgico", "slug": "instrumental-neuroquirurgico", "description": "Instrumental para neurocirugía.", "active": true, "products": [] }
+      ]
+    },
+    {
+      "id": "maxilofacial",
+      "name": "Maxilofacial",
+      "slug": "maxilofacial",
+      "description": "Soluciones para cirugía maxilofacial y reconstrucción.",
+      "image": "https://ik.imagekit.io/lydzqzzkm/Designer.png",
+      "active": true,
+      "subcategories": [
+        { "id": "osteosintesis-maxilofacial", "name": "Osteosíntesis maxilofacial", "slug": "osteosintesis-maxilofacial", "description": "Sistemas de fijación para cirugía maxilofacial.", "active": true, "products": [] },
+        { "id": "placas-tornillos", "name": "Sistemas de placas y tornillos", "slug": "placas-tornillos", "description": "Placas y tornillos especializados.", "active": true, "products": [] },
+        { "id": "mallas-reconstruccion", "name": "Mallas de reconstrucción", "slug": "mallas-reconstruccion", "description": "Mallas para reconstrucción.", "active": true, "products": [] },
+        { "id": "reconstruccion-craneomaxilofacial", "name": "Reconstrucción craneomaxilofacial", "slug": "reconstruccion-craneomaxilofacial", "description": "Soluciones de reconstrucción especializada.", "active": true, "products": [] },
+        { "id": "instrumental-maxilofacial", "name": "Instrumental maxilofacial", "slug": "instrumental-maxilofacial", "description": "Instrumental para cirugía maxilofacial.", "active": true, "products": [] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "categories": [
+    {
+      "id": "ejemplo",
+      "name": "Categoría de ejemplo",
+      "slug": "ejemplo",
+      "description": "Ejemplo de plantilla.",
+      "image": "/assets/categories/ejemplo.webp",
+      "active": false,
+      "subcategories": [
+        {
+          "id": "subcategoria-ejemplo",
+          "name": "Subcategoría de ejemplo",
+          "slug": "subcategoria-ejemplo",
+          "description": "Ejemplo de subcategoría.",
+          "active": false,
+          "products": [
+            {
+              "id": "producto-ejemplo",
+              "slug": "producto-ejemplo",
+              "name": "Nombre del producto",
+              "description": "Descripción autorizada del producto.",
+              "image": "https://example.com/producto.webp",
+              "imageAlt": "Fotografía del producto",
+              "code": "REF-001",
+              "brand": "Fabricante",
+              "gallery": [],
+              "specifications": [
+                { "label": "Material", "value": "Especificación autorizada" }
+              ],
+              "published": false
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
