@@ -8,10 +8,12 @@ import SubcategoryPage from './pages/SubcategoryPage'
 import ProductPage from './pages/ProductPage'
 import SearchPage from './pages/SearchPage'
 import NotFoundPage from './pages/NotFoundPage'
+import ScrollToTop from './components/common/ScrollToTop'
 
 export default function App() {
   return (
     <div className="app-shell">
+      <ScrollToTop />
       <Header />
       <main>
         <Routes>

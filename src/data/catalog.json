@@ -22,6 +22,7 @@
               "description": "Placa de osteosíntesis diseñada anatómicamente para la fijación de fracturas de la región distal del peroné (fíbula), especialmente aquellas que comprometen la zona cercana a la articulación del tobillo. Su diseño permite adaptarse al contorno del hueso, proporcionando múltiples puntos de fijación en la región distal y facilitando el abordaje de diferentes patrones de fractura. Incorpora un sistema combinado de orificios LCP (bloqueados) y DCP (compresión dinámica), compatible con tornillos de 2.7 mm y 3.5 mm, permitiendo combinar técnicas de bloqueo y compresión según las características de la fractura y los requerimientos del procedimiento quirúrgico.",
               "image": "https://ik.imagekit.io/lydzqzzkm/Subti%CC%81tulo%20(16)-Photoroom.png?updatedAt=1796665047191",
               "imageAlt": "Placa Bloqueada para Peroné Distal 2.7/3.5 mm LCP/DCP",
+              "material": "Acero",
               "published": true
             }
           ]
@@ -34,12 +35,13 @@
           "active": true,
           "products": [
              {
-              "id": "placa-recta-dcp-convencional-3.5-mm",
-              "slug": "placa-recta-dcp-convencional-3.5-mm",
+              "id": "placa-recta-dcp-convencional-3.5-mm-estrecha",
+              "slug": "placa-recta-dcp-convencional-3.5-mm-estrecha",
               "name": "Placa Recta DCP Convencional 3.5 mm",
               "description": "Placa de osteosíntesis diseñada para la fijación de fracturas óseas mediante el principio de compresión dinámica (DCP). Su diseño recto permite su utilización en diferentes regiones anatómicas, ofreciendo opciones de fijación y compresión mediante tornillos corticales de 3.5 mm.",
               "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20DCP%20Recta%20Estrecha%202.7mm.png",
               "imageAlt": "Placa Recta DCP Convencional 3.5 mm",
+              "material": "Titanio",
               "published": true
             },
             {
@@ -49,6 +51,7 @@
               "description": "Placa de osteosíntesis diseñada para la fijación y reconstrucción de fracturas óseas. Su configuración combina orificios LCP (bloqueados) y DCP (compresión dinámica), permitiendo utilizar tornillos corticales y bloqueados de 3.5 mm según los requerimientos de la técnica quirúrgica. Su diseño versátil facilita distintas opciones de fijación y adaptación a las necesidades anatómicas y quirúrgicas de cada procedimiento.",
               "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20de%20Reconstrucci%C3%B3n%20LCP_DCP%203.5%20mm?updatedAt=1796676777475",
               "imageAlt": "Placa de Reconstrucción LCP/DCP 3.5 mm",
+              "material": "Acero",
               "published": true
             }, 
             {
@@ -58,6 +61,7 @@
               "description": "Placa de osteosíntesis con diseño anatómico en forma de S, desarrollada para adaptarse al contorno de la clavícula y facilitar la fijación de fracturas. Incorpora un sistema combinado de orificios LCP (bloqueados) y DCP (compresión dinámica), que permite utilizar tornillos de 3.5 mm y aplicar diferentes técnicas de fijación según los requerimientos quirúrgicos.",
               "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20LCP%20curva.png",
               "imageAlt": "Placa anatomica de clavicula LCP/DCP 3.5mm",
+              "material": "Acero",
               "published": true
             },
             {
@@ -67,6 +71,7 @@
               "description": "Placa de osteosíntesis diseñada para la fijación de fracturas óseas mediante el principio de compresión dinámica (DCP). Su perfil de 1/3 de caña proporciona una estructura anatómica de bajo perfil, utilizada en procedimientos de fijación y estabilización ósea. Cuenta con orificios de compresión dinámica que permiten la aplicación de tornillos corticales de 3.5 mm, facilitando la compresión interfragmentaria según la técnica quirúrgica empleada",
               "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20DCP%20tercio%20de%20Tubo.png?updatedAt=1796664996300",
               "imageAlt": "Placa 1/3 de Caña DCP Convencional 3.5 mm",
+              "material": "Acero",
               "published": true
             },
             {
@@ -76,6 +81,7 @@
               "description": "Placa anatómica de osteosíntesis diseñada para la fijación de fracturas de húmero proximal. Su configuración incorpora orificios LCP (bloqueados) y DCP (compresión dinámica), permitiendo diferentes alternativas de fijación mediante tornillos de 3.5 mm. Su diseño anatómico está adaptado a la región proximal del húmero y permite combinar técnicas de bloqueo y compresión de acuerdo con los requerimientos del procedimiento quirúrgico.",
               "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20LCP%20Humero.png?updatedAt=1796665047452",
               "imageAlt": "Placa PHILOS 3.5 mm LCP/DCP",
+              "material": "Acero",
               "published": true
             },
             {
@@ -85,6 +91,7 @@
               "description": "Placa de osteosíntesis diseñada para la fijación de fracturas óseas mediante el principio de compresión dinámica (DCP). Su diseño recto permite su utilización en diferentes regiones anatómicas, ofreciendo opciones de fijación y compresión mediante tornillos corticales de 3.5 mm.",
               "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20DCP%20Recta%20Estrecha%202.7mm.png?updatedAt=1796664105422",
               "imageAlt": "Placa Recta DCP Convencional 3.5 mm",
+              "material": "Acero",
               "published": true
             },
             {
@@ -94,6 +101,7 @@
               "description": "Placa de osteosíntesis diseñada para la fijación y reconstrucción de fracturas óseas. Cuenta con un diseño de orificios redondos con sistema LCP (bloqueo de ángulo fijo), compatible con tornillos bloqueados de 3.5 mm. Su configuración permite una fijación estable y ofrece versatilidad para adaptarse a diferentes necesidades anatómicas y técnicas quirúrgicas.",
               "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20de%20reconstruccion%20DCP.png?updatedAt=1796665047294",
               "imageAlt": "Placa de Reconstrucción 3.5 mm LCP (Round Hole)",
+              "material": "Acero",
               "published": true
             },
             {
@@ -103,6 +111,7 @@
               "description": "Utilizada en procedimientos de osteosíntesis para la fijación de fracturas diafisarias de huesos largos, especialmente en húmero, radio, cúbito y tibia, según la localización y características de la fractura. Puede emplearse en fracturas transversales, oblicuas y otros patrones que permitan la aplicación de las técnicas de fijación correspondientes. Su configuración ofrece versatilidad para aplicar técnicas de bloqueo y compresión dinámica, adaptándose a diferentes patrones de fractura y necesidades de reconstrucción ósea.",
               "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20LCP%20Recta.png?updatedAt=1796665047305",
               "imageAlt": "Placa recta estrecha LCP/DCP 3.5MM",
+              "material": "Acero",
               "published": true
             },
             {
@@ -112,6 +121,7 @@
               "description": "Utilizada para la fijación de fracturas de la tibia distal, incluyendo fracturas metafisarias y fracturas próximas a la articulación del tobillo. Su configuración permite abordar diferentes patrones de fractura, de acuerdo con su localización, características y planificación quirúrgica. Su configuración combina orificios LCP (bloqueados) y DCP (compresión dinámica), permitiendo diferentes alternativas de fijación mediante tornillos de 3.5 mm.",
               "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20LCP%20Tibia%20Distal.png?updatedAt=1796665045799",
               "imageAlt": "Placa distal medial de tibia LCP/DCP 3.5MM",
+              "material": "Acero",
               "published": true
             },
             {
@@ -121,6 +131,7 @@
               "description": "Utilizada en procedimientos de osteosíntesis para la fijación de fracturas de tibia proximal, especialmente fracturas de la meseta tibial lateral y fracturas metafisarias. Permite abordar diferentes patrones de fractura, incluyendo aquellos que requieren soporte y fijación de la región articular, de acuerdo con su localización, características y planificación quirúrgica. Incorpora un sistema combinado de orificios LCP (bloqueados) y DCP (compresión dinámica), compatible con tornillos de 3.5 mm, permitiendo aplicar técnicas de bloqueo y compresión según las características de la fractura y los requerimientos del procedimiento quirúrgico.",
               "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20de%20compresion%20para%20tibia.png?updatedAt=1796665022511",
               "imageAlt": "Placa Proximal Lateral de tibia  (L)LCP/DCP 3.5MM",
+              "material": "Acero",
               "published": true
             },
             {
@@ -130,6 +141,7 @@
               "description": "Placa de osteosíntesis diseñada para la fijación de fracturas de la región proximal medial de la tibia. Su configuración anatómica en forma de T permite distribuir los puntos de fijación en la porción proximal del hueso, facilitando el abordaje de diferentes patrones de fractura.",
               "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20proximal%20medial%20de%20tbia%203.5mm.png?updatedAt=1796665047486",
               "imageAlt": "Placa Proximal Medial de Tibia en T LCP/DCP 3.5 mm",
+              "material": "Acero",
               "published": true
             }
           ]
@@ -147,6 +159,7 @@
               "description": "Placa de osteosíntesis diseñada para la fijación y estabilización de fracturas de la región proximal de la tibia, especialmente aquellas que requieren soporte de los fragmentos óseos. Su configuración en forma de T permite distribuir los puntos de fijación en la región proximal, ofreciendo diferentes alternativas para abordar distintos patrones de fractura. Incorpora un sistema combinado de orificios LCP (bloqueados) y DCP (compresión dinámica), compatible con tornillos de 4.5 mm, permitiendo aplicar técnicas de bloqueo y compresión según las características de la fractura y los requerimientos del procedimiento quirúrgico.",
               "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20LCP%20sosten%20en%20forma%20de%20T%204.5mm%205.0mm.png?updatedAt=1796665045633",
               "imageAlt": "Placa en T de Sostén Tibial 4.5 mm LCP/DCP",
+              "material": "Acero",
               "published": true
             },
             {
@@ -156,6 +169,7 @@
               "description": "Placa de osteosíntesis diseñada para la fijación de fracturas de la región proximal lateral de la tibia, especialmente aquellas que comprometen la meseta tibial. Su diseño anatómico permite adaptarse al contorno de la región lateral de la tibia proximal, proporcionando múltiples puntos de fijación para abordar diferentes patrones de fractura. Incorpora un sistema combinado de orificios LCP (bloqueados) y DCP (compresión dinámica), compatible con tornillos de 4.5 mm, permitiendo aplicar técnicas de bloqueo y compresión según las características de la fractura y los requerimientos del procedimiento quirúrgico.",
               "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20LCP%20lateral%20de%20sosten%20Tibial%204.5mm%205.0mm.png?updatedAt=1796665047494",
               "imageAlt": "Placa Proximal Lateral de Tibia LCP/DCP 4.5 mm (PALO DE HOCKEY)",
+              "material": "Acero",
               "published": true
             },
             {
@@ -165,6 +179,7 @@
               "description": "Utilizada en procedimientos de osteosíntesis para la fijación de fracturas del fémur distal, incluyendo fracturas supracondíleas, intercondíleas y metafisarias. Su configuración permite abordar diferentes patrones de fractura, tanto extraarticulares como intraarticulares, de acuerdo con su localización, características y planificación quirúrgica. Incorpora un sistema de bloqueo LCP (Locking Compression Plate), compatible con tornillos de 4.5 y 5.0 mm, que permite una fijación angular estable y diferentes alternativas de estabilización ósea según las características de la fractura y los requerimientos del procedimiento quirúrgico.",
               "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20LCP%20Femur%20distal.png?updatedAt=1796665047531",
               "imageAlt": "Placa de femur distal LCP/DCP 5.0MM",
+              "material": "Acero",
               "published": true
             }
           ]

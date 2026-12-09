@@ -12,6 +12,7 @@ export interface Product {
   imageAlt?: string
   code?: string
   brand?: string
+  material?: 'Acero' | 'Titanio'
   gallery?: string[]
   specifications?: Specification[]
   published: boolean

@@ -39,6 +39,7 @@ Para agregar un producto, agregue un objeto dentro de `products` de una subcateg
   "imageAlt": "Fotografía del producto",
   "code": "REF-001",
   "brand": "Fabricante",
+  "material": "Acero",
   "gallery": [],
   "specifications": [
     { "label": "Material", "value": "Dato autorizado" }

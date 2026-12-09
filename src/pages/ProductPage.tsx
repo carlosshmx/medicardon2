@@ -34,7 +34,7 @@ export default function ProductPage() {
   const emailUrl = `mailto:${siteConfig.email}?subject=${encodeURIComponent(`Consulta: ${product.name}`)}&body=${encodeURIComponent(emailBody)}`
 
   return (
-    <div className="page product-page">
+    <div className={`page product-page${product.material === 'Titanio' ? ' product-page-titanio' : ''}`}>
       <div className="container">
         <Breadcrumbs items={[
           { label: 'Catálogo', to: '/catalogo' },
@@ -50,6 +50,11 @@ export default function ProductPage() {
           <div className="product-detail-info">
             {product.code && <p className="product-code">Referencia {product.code}</p>}
             <h1>{product.name}</h1>
+            {product.material && (
+              <span className={`detail-material-badge material-${product.material.toLowerCase()}`}>
+                {product.material}
+              </span>
+            )}
             {product.brand && <p className="product-brand">Marca: {product.brand}</p>}
             <p className="product-description">{product.description}</p>
             {(product.specifications?.length ?? 0) > 0 && (

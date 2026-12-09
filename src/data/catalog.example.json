@@ -24,6 +24,7 @@
               "imageAlt": "Fotografía del producto",
               "code": "REF-001",
               "brand": "Fabricante",
+              "material": "Acero",
               "gallery": [],
               "specifications": [
                 { "label": "Material", "value": "Especificación autorizada" }
