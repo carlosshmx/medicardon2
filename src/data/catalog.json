@@ -9,50 +9,123 @@
       "active": true,
       "subcategories": [
         {
-          "id": "placas",
-          "name": "Placas",
-          "slug": "placas",
-          "description": "Placas para traumatología.",
+          "id": "placas-2.7mm",
+          "name": "Placas 2.7mm",
+          "slug": "placas-2.7mm",
+          "description": "Placas para traumatología medidas 2.7mm.",
           "active": true,
           "products": [
-            {
-              "id": "placa-dcp-recta-estrecha-2-7mm",
-              "slug": "placa-dcp-recta-estrecha-2-7mm",
-              "name": "Placa DCP recta estrecha 2.7mm",
-              "description": "Placa DCP recta estrecha 2.7mm",
-              "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20DCP%20Recta%20Estrecha%202.7mm.png",
-              "imageAlt": "Placa DCP recta estrecha 2.7mm",
-              "published": true
-            },
-            {
-              "id": "placa-lcp-femur-distal",
-              "slug": "placa-lcp-femur-distal",
-              "name": "Placa LCP Femur distal",
-              "description": "Placa LCP Femur distal",
-              "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20LCP%20Femur%20distal.png",
-              "imageAlt": "Placa LCP Femur distal",
-              "published": true
-            },
-            {
-              "id": "placa-lcp-curva",
-              "slug": "placa-lcp-curva",
-              "name": "Placa LCP curva",
-              "description": "Placa LCP curva",
-              "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20LCP%20curva.png",
-              "imageAlt": "Placa LCP curva",
-              "published": true
-            },
-            {
-              "id": "placa-lcp-lateral-sosten-tibial-4-5mm-5-0mm",
-              "slug": "placa-lcp-lateral-sosten-tibial-4-5mm-5-0mm",
-              "name": "Placa LCP lateral de sosten Tibial 4.5mm 5.0mm",
-              "description": "Placa LCP lateral de sosten Tibial 4.5mm 5.0mm",
-              "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20LCP%20lateral%20de%20sosten%20Tibial%204.5mm%205.0mm.png",
-              "imageAlt": "Placa LCP lateral de sosten Tibial 4.5mm 5.0mm",
-              "published": true
-            }
+            {}
           ]
         },
+                {
+          "id": "placas-3.5mm",
+          "name": "Placas 3.5mm",
+          "slug": "placas-3.5mm",
+          "description": "Placas para traumatología medidas 3.5mm.",
+          "active": true,
+          "products": [
+             {
+              "id": "placa-recta-dcp-convencional-3.5-mm",
+              "slug": "placa-recta-dcp-convencional-3.5-mm",
+              "name": "Placa Recta DCP Convencional 3.5 mm",
+              "description": "Placa de osteosíntesis diseñada para la fijación de fracturas óseas mediante el principio de compresión dinámica (DCP). Su diseño recto permite su utilización en diferentes regiones anatómicas, ofreciendo opciones de fijación y compresión mediante tornillos corticales de 3.5 mm.",
+              "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20DCP%20Recta%20Estrecha%202.7mm.png",
+              "imageAlt": "Placa Recta DCP Convencional 3.5 mm",
+              "published": true
+            },
+            {
+              "id": "placa-de-reconstrucción-lcp_dcp-3.5-mm",
+              "slug": "placa-de-reconstrucción-lcp_dcp-3.5-mm",
+              "name": "Placa de Reconstrucción LCP/DCP 3.5 mm",
+              "description": "Placa de osteosíntesis diseñada para la fijación y reconstrucción de fracturas óseas. Su configuración combina orificios LCP (bloqueados) y DCP (compresión dinámica), permitiendo utilizar tornillos corticales y bloqueados de 3.5 mm según los requerimientos de la técnica quirúrgica. Su diseño versátil facilita distintas opciones de fijación y adaptación a las necesidades anatómicas y quirúrgicas de cada procedimiento.",
+              "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20de%20Reconstrucci%C3%B3n%20LCP_DCP%203.5%20mm?updatedAt=1796676777475",
+              "imageAlt": "Placa de Reconstrucción LCP/DCP 3.5 mm",
+              "published": true
+            }, 
+            {
+              "id": "placa-anatomica-de-clavicula-lcp-dcp-3.5mm",
+              "slug": "placa-anatomica-de-clavicula-lcp-dcp-3.5mm",
+              "name": "Placa anatomica de clavicula LCP/DCP 3.5mm",
+              "description": "Placa de osteosíntesis con diseño anatómico en forma de S, desarrollada para adaptarse al contorno de la clavícula y facilitar la fijación de fracturas. Incorpora un sistema combinado de orificios LCP (bloqueados) y DCP (compresión dinámica), que permite utilizar tornillos de 3.5 mm y aplicar diferentes técnicas de fijación según los requerimientos quirúrgicos.",
+              "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20LCP%20curva.png",
+              "imageAlt": "Placa anatomica de clavicula LCP/DCP 3.5mm",
+              "published": true
+            },
+            {
+              "id": "placa-13-de-caña-dcp-convencional-3.5-mm",
+              "slug": "placa-13-de-caña-dcp-convencional-3.5-mm",
+              "name": "Placa 1/3 de Caña DCP Convencional 3.5 mm",
+              "description": "Placa de osteosíntesis diseñada para la fijación de fracturas óseas mediante el principio de compresión dinámica (DCP). Su perfil de 1/3 de caña proporciona una estructura anatómica de bajo perfil, utilizada en procedimientos de fijación y estabilización ósea. Cuenta con orificios de compresión dinámica que permiten la aplicación de tornillos corticales de 3.5 mm, facilitando la compresión interfragmentaria según la técnica quirúrgica empleada",
+              "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20DCP%20tercio%20de%20Tubo.png?updatedAt=1796664996300",
+              "imageAlt": "Placa 1/3 de Caña DCP Convencional 3.5 mm",
+              "published": true
+            },
+            {
+              "id": "placa-PHILOS-3.5-mm-LCP-DCP",
+              "slug": "placa-PHILOS-3.5-mm-LCP-DCP",
+              "name": "Placa PHILOS 3.5 mm LCP/DCP",
+              "description": "Placa anatómica de osteosíntesis diseñada para la fijación de fracturas de húmero proximal. Su configuración incorpora orificios LCP (bloqueados) y DCP (compresión dinámica), permitiendo diferentes alternativas de fijación mediante tornillos de 3.5 mm. Su diseño anatómico está adaptado a la región proximal del húmero y permite combinar técnicas de bloqueo y compresión de acuerdo con los requerimientos del procedimiento quirúrgico.",
+              "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20LCP%20Humero.png?updatedAt=1796665047452",
+              "imageAlt": "Placa PHILOS 3.5 mm LCP/DCP",
+              "published": true
+            },
+            {
+              "id": "placa-recta-dcp-convencional-3.5-mm",
+              "slug": "placa-recta-dcp-convencional-3.5-mm",
+              "name": "Placa Recta DCP Convencional 3.5 mm",
+              "description": "Placa de osteosíntesis diseñada para la fijación de fracturas óseas mediante el principio de compresión dinámica (DCP). Su diseño recto permite su utilización en diferentes regiones anatómicas, ofreciendo opciones de fijación y compresión mediante tornillos corticales de 3.5 mm.",
+              "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20DCP%20Recta%20Estrecha%202.7mm.png?updatedAt=1796664105422",
+              "imageAlt": "Placa Recta DCP Convencional 3.5 mm",
+              "published": true
+            },
+            {
+              "id": "placa-de-reconstrucción-3.5-mm-lcp-round-hole",
+              "slug": "placa-de-reconstrucción-3.5-mm-lcp-round-hole",
+              "name": "Placa de Reconstrucción 3.5 mm LCP (Round Hole)",
+              "description": "Placa de osteosíntesis diseñada para la fijación y reconstrucción de fracturas óseas. Cuenta con un diseño de orificios redondos con sistema LCP (bloqueo de ángulo fijo), compatible con tornillos bloqueados de 3.5 mm. Su configuración permite una fijación estable y ofrece versatilidad para adaptarse a diferentes necesidades anatómicas y técnicas quirúrgicas.",
+              "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20de%20reconstruccion%20DCP.png?updatedAt=1796665047294",
+              "imageAlt": "Placa de Reconstrucción 3.5 mm LCP (Round Hole)",
+              "published": true
+            },
+            {
+              "id": "placa-recta-estrecha-LCP-DCP-3.5mmm",
+              "slug": "placa-recta-estrecha-lcp-dcp-3.5mmm",
+              "name": "Placa recta estrecha LCP/DCP 3.5MM",
+              "description": "Utilizada en procedimientos de osteosíntesis para la fijación de fracturas diafisarias de huesos largos, especialmente en húmero, radio, cúbito y tibia, según la localización y características de la fractura. Puede emplearse en fracturas transversales, oblicuas y otros patrones que permitan la aplicación de las técnicas de fijación correspondientes. Su configuración ofrece versatilidad para aplicar técnicas de bloqueo y compresión dinámica, adaptándose a diferentes patrones de fractura y necesidades de reconstrucción ósea.",
+              "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20LCP%20Recta.png?updatedAt=1796665047305",
+              "imageAlt": "Placa recta estrecha LCP/DCP 3.5MM",
+              "published": true
+            },
+            {
+              "id": "placa-distal-medial-de-tibia-LCP-DCP-3.5mmm",
+              "slug": "placa-distal-medial-de-tibia-lcp-dcp-3.5mmm",
+              "name": "Placa distal medial de tibia LCP/DCP 3.5MM",
+              "description": "Utilizada para la fijación de fracturas de la tibia distal, incluyendo fracturas metafisarias y fracturas próximas a la articulación del tobillo. Su configuración permite abordar diferentes patrones de fractura, de acuerdo con su localización, características y planificación quirúrgica. Su configuración combina orificios LCP (bloqueados) y DCP (compresión dinámica), permitiendo diferentes alternativas de fijación mediante tornillos de 3.5 mm.",
+              "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20LCP%20Tibia%20Distal.png?updatedAt=1796665045799",
+              "imageAlt": "Placa distal medial de tibia LCP/DCP 3.5MM",
+              "published": true
+            },
+            {
+              "id": "placa-proximal-lateral-de-tibia-LCP-DCP-3.5mm",
+              "slug": "placa-proximal-lateral-de-tibia-lcp-dcp-3.5mm",
+              "name": "Placa Proximal Lateral de tibia  (L)LCP/DCP 3.5MM",
+              "description": "Utilizada en procedimientos de osteosíntesis para la fijación de fracturas de tibia proximal, especialmente fracturas de la meseta tibial lateral y fracturas metafisarias. Permite abordar diferentes patrones de fractura, incluyendo aquellos que requieren soporte y fijación de la región articular, de acuerdo con su localización, características y planificación quirúrgica. Incorpora un sistema combinado de orificios LCP (bloqueados) y DCP (compresión dinámica), compatible con tornillos de 3.5 mm, permitiendo aplicar técnicas de bloqueo y compresión según las características de la fractura y los requerimientos del procedimiento quirúrgico.",
+              "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20de%20compresion%20para%20tibia.png?updatedAt=1796665022511",
+              "imageAlt": "Placa Proximal Lateral de tibia  (L)LCP/DCP 3.5MM",
+              "published": true
+            },
+            {
+              "id": "placa-proximal-medial-de-tibia-en-t-lcp-dcp-3.5mm",
+              "slug": "placa-proximal-medial-de-tibia-en-t-lcp-dcp-3.5mm",
+              "name": "Placa Proximal Medial de Tibia en T LCP/DCP 3.5 mm",
+              "description": "Placa de osteosíntesis diseñada para la fijación de fracturas de la región proximal medial de la tibia. Su configuración anatómica en forma de T permite distribuir los puntos de fijación en la porción proximal del hueso, facilitando el abordaje de diferentes patrones de fractura.",
+              "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20proximal%20medial%20de%20tbia%203.5mm.png?updatedAt=1796665047486",
+              "imageAlt": "Placa Proximal Medial de Tibia en T LCP/DCP 3.5 mm",
+              "published": true
+            }
+        ]
+      },
         { "id": "tornillos", "name": "Tornillos", "slug": "tornillos", "description": "Tornillos para traumatología.", "active": true, "products": [] },
         { "id": "protesis", "name": "Protesis", "slug": "protesis", "description": "Prótesis para traumatología.", "active": true, "products": [] }
       ]
