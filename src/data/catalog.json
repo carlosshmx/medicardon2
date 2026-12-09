@@ -15,7 +15,15 @@
           "description": "Placas para traumatología medidas 2.7mm.",
           "active": true,
           "products": [
-            {}
+            {
+              "id": "placa-bloqueada-para-perone-distal-2.7-3.5-mm-lcp-dcp",
+              "slug": "placa-bloqueada-para-perone-distal-2.7-3.5-mm-lcp-dcp",
+              "name": "Placa Bloqueada para Peroné Distal 2.7/3.5 mm LCP/DCP",
+              "description": "Placa de osteosíntesis diseñada anatómicamente para la fijación de fracturas de la región distal del peroné (fíbula), especialmente aquellas que comprometen la zona cercana a la articulación del tobillo. Su diseño permite adaptarse al contorno del hueso, proporcionando múltiples puntos de fijación en la región distal y facilitando el abordaje de diferentes patrones de fractura. Incorpora un sistema combinado de orificios LCP (bloqueados) y DCP (compresión dinámica), compatible con tornillos de 2.7 mm y 3.5 mm, permitiendo combinar técnicas de bloqueo y compresión según las características de la fractura y los requerimientos del procedimiento quirúrgico.",
+              "image": "https://ik.imagekit.io/lydzqzzkm/Subti%CC%81tulo%20(16)-Photoroom.png?updatedAt=1796665047191",
+              "imageAlt": "Placa Bloqueada para Peroné Distal 2.7/3.5 mm LCP/DCP",
+              "published": true
+            }
           ]
         },
                 {
@@ -124,8 +132,43 @@
               "imageAlt": "Placa Proximal Medial de Tibia en T LCP/DCP 3.5 mm",
               "published": true
             }
-        ]
-      },
+          ]
+      },{
+          "id": "placas-4.5mm-5.0mm",
+          "name": "Placas 4.5mm/5.0mm",
+          "slug": "placas-4.5mm-5.0mm",
+          "description": "Placas para traumatología medidas 4.5mm.",
+          "active": true,
+          "products": [
+            {
+              "id": "placa-en-t-de-sosten-tibial-4.5-mm-lcp-dcp",
+              "slug": "placa-en-t-de-sosten-tibial-4.5-mm-lcp-dcp",
+              "name": "Placa en T de Sostén Tibial 4.5 mm LCP/DCP",
+              "description": "Placa de osteosíntesis diseñada para la fijación y estabilización de fracturas de la región proximal de la tibia, especialmente aquellas que requieren soporte de los fragmentos óseos. Su configuración en forma de T permite distribuir los puntos de fijación en la región proximal, ofreciendo diferentes alternativas para abordar distintos patrones de fractura. Incorpora un sistema combinado de orificios LCP (bloqueados) y DCP (compresión dinámica), compatible con tornillos de 4.5 mm, permitiendo aplicar técnicas de bloqueo y compresión según las características de la fractura y los requerimientos del procedimiento quirúrgico.",
+              "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20LCP%20sosten%20en%20forma%20de%20T%204.5mm%205.0mm.png?updatedAt=1796665045633",
+              "imageAlt": "Placa en T de Sostén Tibial 4.5 mm LCP/DCP",
+              "published": true
+            },
+            {
+              "id": "placa-proximal-lateral-de-tibia-lcp-dcp-4.5-mm",
+              "slug": "placa-proximal-lateral-de-tibia-lcp-dcp-4.5-mm",
+              "name": "Placa Proximal Lateral de Tibia LCP/DCP 4.5 mm (PALO DE HOCKEY)",
+              "description": "Placa de osteosíntesis diseñada para la fijación de fracturas de la región proximal lateral de la tibia, especialmente aquellas que comprometen la meseta tibial. Su diseño anatómico permite adaptarse al contorno de la región lateral de la tibia proximal, proporcionando múltiples puntos de fijación para abordar diferentes patrones de fractura. Incorpora un sistema combinado de orificios LCP (bloqueados) y DCP (compresión dinámica), compatible con tornillos de 4.5 mm, permitiendo aplicar técnicas de bloqueo y compresión según las características de la fractura y los requerimientos del procedimiento quirúrgico.",
+              "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20LCP%20lateral%20de%20sosten%20Tibial%204.5mm%205.0mm.png?updatedAt=1796665047494",
+              "imageAlt": "Placa Proximal Lateral de Tibia LCP/DCP 4.5 mm (PALO DE HOCKEY)",
+              "published": true
+            },
+            {
+              "id": "placa-de-femur-distal-lcp-dcp-5.0mm",
+              "slug": "placa-de-femur-distal-lcp-dcp-5.0mm",
+              "name": "Placa de femur distal LCP/DCP 5.0MM",
+              "description": "Utilizada en procedimientos de osteosíntesis para la fijación de fracturas del fémur distal, incluyendo fracturas supracondíleas, intercondíleas y metafisarias. Su configuración permite abordar diferentes patrones de fractura, tanto extraarticulares como intraarticulares, de acuerdo con su localización, características y planificación quirúrgica. Incorpora un sistema de bloqueo LCP (Locking Compression Plate), compatible con tornillos de 4.5 y 5.0 mm, que permite una fijación angular estable y diferentes alternativas de estabilización ósea según las características de la fractura y los requerimientos del procedimiento quirúrgico.",
+              "image": "https://ik.imagekit.io/lydzqzzkm/Placa%20LCP%20Femur%20distal.png?updatedAt=1796665047531",
+              "imageAlt": "Placa de femur distal LCP/DCP 5.0MM",
+              "published": true
+            }
+          ]
+        },
         { "id": "tornillos", "name": "Tornillos", "slug": "tornillos", "description": "Tornillos para traumatología.", "active": true, "products": [] },
         { "id": "protesis", "name": "Protesis", "slug": "protesis", "description": "Prótesis para traumatología.", "active": true, "products": [] }
       ]
